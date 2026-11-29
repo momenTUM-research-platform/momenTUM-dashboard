@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use the momenTUM Researcher Dashboard, please cite this software."
+type: software
+title: "momenTUM Researcher Dashboard"
+authors:
+  - family-names: Petliak
+    given-names: Nataliia
+  - family-names: Spitschan
+    given-names: Manuel
+repository-code: "https://github.com/momenTUM-research-platform/momenTUM-dashboard"
+url: "https://github.com/momenTUM-research-platform/momenTUM-dashboard"
+license: GPL-3.0-only
+keywords:
+  - ecological momentary assessment
+  - study monitoring
+  - research software
